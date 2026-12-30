@@ -4,7 +4,7 @@ export const SITE = {
   name: "GoalTec Solutions",
   email: "info@goaltec.solutions",
   careersEmail: "careers@goaltec.solutions",
-  phone: "+00 0000 000000",
+  //phone: "+00 0000 000000",
   address: "623, Krishna Business Center, Vijay Nagar, Indore",
 };
 

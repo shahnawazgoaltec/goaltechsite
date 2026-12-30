@@ -6,7 +6,7 @@ import WhatWeMake from "@/components/WhatWeMake";
 import Toolbox from "@/components/Toolbox";
 import Mix from "@/components/Mix";
 import Work from "@/components/Work";
-import Testimonials from "@/components/Testimonials";
+//import Testimonials from "@/components/Testimonials";
 import Careers from "@/components/Careers";
 import Contact from "@/components/Contact";
 
@@ -21,7 +21,7 @@ export default function HomePage() {
       <Toolbox />
       <Mix />
       <Work />
-      <Testimonials />
+      {/* <Testimonials /> */}
       <Careers />
       <Contact />
     </>

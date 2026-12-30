@@ -37,13 +37,13 @@ export default function Work() {
             </div>
           </div>
         ))}
-        <div className="logos">
+        {/* <div className="logos">
           <span>Teams we&apos;ve built with</span>
           <div className="chip">
             <Image src="/logos/dydon-ai.png" alt="DydonAI" width={181} height={28} style={{ height: 28, width: "auto" }} />
           </div>
           <div className="chip"><span className="rg">ResumeGenius</span></div>
-        </div>
+        </div> */}
       </div>
     </section>
   );
