@@ -8,7 +8,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
-  title: "GoalTec | Collaborative software, design and AI",
+  title: "GoalTec Solutions | Collaborative software, design and AI",
   description:
     "A collaborative studio building thoughtful software, UI/UX and AI/ML solutions. We build with you and choose what fits.",
 };
