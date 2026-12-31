@@ -98,13 +98,25 @@ export const STEPS = [
   { title: "Stay close", text: "We don't vanish after go-live. We're around as things grow and change." },
 ];
 
+// Black in light theme, white in dark theme
+const inkStyle = (
+  <style>{`
+    .icon-ink { fill: #121212; }
+    [data-theme="dark"] .icon-ink { fill: #fff; }
+    [data-theme="dark"] nav a:hover { color: #FFE58A; }
+    [data-theme="dark"] #approach li::before { background: #f5c518; color: #000; }
+    a[href^="mailto:"]:hover { text-decoration: none !important; }
+  `}</style>
+);
+
 export const MAKE: { title: string; text: string; icon: ReactNode }[] = [
   {
     title: "Products people enjoy using",
     text: "Web and digital products shaped around real users, from first sketch to polished interface, with design and engineering working as one.",
     icon: (
       <>
-        <path d="M0 24A24 24 0 0 1 24 0v24z" fill="#121212" />
+        {inkStyle}
+        <path d="M0 24A24 24 0 0 1 24 0v24z" className="icon-ink" />
         <circle cx="36" cy="36" r="12" fill="#F5C518" />
       </>
     ),
@@ -114,8 +126,9 @@ export const MAKE: { title: string; text: string; icon: ReactNode }[] = [
     text: "Internal tools, platforms and integrations that remove friction and keep work moving. Built on solid full-stack foundations in Java and Python.",
     icon: (
       <>
+        {inkStyle}
         <rect width="22" height="22" rx="6" fill="#FFEBA8" />
-        <rect x="26" y="26" width="22" height="22" rx="6" fill="#121212" />
+        <rect x="26" y="26" width="22" height="22" rx="6" className="icon-ink" />
       </>
     ),
   },
@@ -134,8 +147,9 @@ export const MAKE: { title: string; text: string; icon: ReactNode }[] = [
     text: "Modernising and connecting what you already have, gradually and without drama.",
     icon: (
       <>
+        {inkStyle}
         <path d="M24 0a24 24 0 0 1 0 48z" fill="#F5C518" />
-        <path d="M24 48a24 24 0 0 1 0-48v12a12 12 0 0 0 0 24z" fill="#121212" />
+        <path d="M24 48a24 24 0 0 1 0-48v12a12 12 0 0 0 0 24z" className="icon-ink" />
       </>
     ),
   },
@@ -157,7 +171,7 @@ export const TOOLS = [
 ];
 
 export const MIX = [
-  { color: "var(--cobalt)", title: "Energy meets experience", text: "Fresh, restless curiosity sits next to hard-won judgement, and each makes the other better." },
+  { color: "var(--pink)", title: "Energy meets experience", text: "Fresh, restless curiosity sits next to hard-won judgement, and each makes the other better." },
   { color: "var(--sun)", title: "Design, code and data in the same room", text: "Designers, engineers and AI specialists work side by side, so ideas don't get lost in handoffs." },
   { color: "var(--mint)", title: "Always learning, openly", text: "Nobody here pretends to know everything. We share what we learn and pick up new skills when a project needs them." },
   { color: "var(--pink)", title: "Easy to talk to", text: "Direct, friendly and low on ego. That's how the best work gets made." },

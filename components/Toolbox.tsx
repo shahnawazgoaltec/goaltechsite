@@ -10,7 +10,7 @@ export default function Toolbox() {
           {TOOLS.map((t) => (
             <span key={t}>{t}</span>
           ))}
-          <span className="any">+ whatever the problem calls for</span>
+          <span className="any" style={{ color: "white" }}>+ whatever the problem calls for</span>
         </div>
       </div>
     </section>

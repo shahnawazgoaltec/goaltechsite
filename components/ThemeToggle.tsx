@@ -3,7 +3,7 @@
 export default function ThemeToggle() {
   const toggle = () => {
     const root = document.documentElement;
-    const next = root.dataset.theme === "dark" ? "light" : "dark";
+    const next = root.dataset.theme === "light" ? "dark" : "light";
     root.dataset.theme = next;
     try {
       localStorage.setItem("gt-theme", next);

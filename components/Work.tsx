@@ -33,7 +33,7 @@ export default function Work() {
             <div className="cols">
               <div><h4 style={col("var(--sun)")}>Where it started</h4><p>{p.started}</p></div>
               <div><h4 style={col("var(--mint)")}>What we did together</h4><p>{p.did}</p></div>
-              <div><h4 style={col("var(--cobalt)")}>Where it is now</h4><p>{p.now}</p></div>
+              <div><h4 style={col("var(--sun)")}>Where it is now</h4><p>{p.now}</p></div>
             </div>
           </div>
         ))}
